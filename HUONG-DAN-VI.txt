@@ -1,0 +1,4 @@
+ABRA 0.6.2 - Bản mã nguồn bổ sung tiếng Việt
+Đã dịch 514 mục trong bảng giao diện và 79 mục menu ứng dụng, bổ sung ngày tháng, lời chào và thông báo. Tiếng Việt là mặc định cho cấu hình mới. Cấu hình cũ có thể chọn Tiếng Việt trong Language.
+Cài Rust (https://rustup.rs/) và Visual Studio Build Tools với Desktop development with C++, sau đó chạy BUILD-VI.bat. Nếu thành công, tệp chạy nằm tại target\release\abra.exe.
+Chưa biên dịch hoặc kiểm thử trên Windows. Một số chuỗi nằm ngoài hệ thống dịch, tên sản phẩm và nội dung do Windows/ứng dụng khác cung cấp có thể vẫn giữ nguyên.
